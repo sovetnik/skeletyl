@@ -1,6 +1,4 @@
-layout:
-  zmk_keyboard: corneish_zen
-  layout_name: foostan_corne_5col_layout
+layout: {dts_layout: boards/arm/skeletyl/skeletyl.dtsi, layout_name: skeletyl_5col_layout}
 layers:
   DEFAULT:
   - Q
@@ -35,84 +33,10 @@ layers:
   - /
   - Caps Lock
   - {t: ␣, h: Shift}
-  - '&la 4'
-  - '&la 3'
-  - {t: ⌫, h: Shift}
-  - ALT_CHARS
-  COMMIT:
-  - ↹
-  - Q
-  - W
-  - E
-  - R
-  - Y
-  - U
-  - S
-  - V
-  - ↹
-  - LSFT
-  - A
-  - S
-  - D
-  - F
-  - ↹
-  - J
-  - K
-  - L
-  - LSFT
-  - Ctrl
-  - Z
-  - X
-  - C
-  - V
-  - ''
-  - ''
-  - ''
-  - ''
-  - Ctrl
-  - Alt
-  - ␣
-  - COMMIT_FN
-  - {t: COMMIT, h: toggle}
-  - ␣
-  - Print Scrn
-  COMMIT_FN:
-  - '5'
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - RGB TOG
-  - ''
-  - ''
-  - ''
-  - ''
-  - '0'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - G
-  - J
-  - I
-  - M
-  - T
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Esc
-  - ⏎
-  - {type: held}
-  - ''
-  - ''
-  - ''
+  - NAVIGATION
+  - SYMBOLS
+  - {t: ⌫, h: NAVIGATION}
+  - {t: ⌦, h: ALT_CHARS}
   SYMBOLS:
   - '1'
   - '2'
@@ -147,7 +71,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   NAVIGATION:
@@ -173,8 +97,8 @@ layers:
   - ⏎
   - Ctl+←
   - Ctl+→
-  - {t: COMMIT, h: toggle}
-  - Print Scrn
+  - Gui+Sft+3
+  - Gui+Sft+4
   - ↹
   - ↹
   - Page Up
@@ -183,9 +107,9 @@ layers:
   - ''
   - COMMAND
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: Shift, type: held alternate}
   - {t: ▽, type: trans}
   NUMPAD:
   - KP 1
@@ -220,15 +144,15 @@ layers:
   - F10
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
+  - {type: held alternate}
   - {t: ▽, type: trans}
   ALT_CHARS:
   - AltGr+Q
   - AltGr+W
-  - AltGr+E
-  - AltGr+R
+  - {t: '&m_hold_mod_press_key LGUI TAB', s: ↹}
+  - {t: '&m_hold_mod_press_key LCTRL TAB', s: ↹}
   - AltGr+T
   - AltGr+Y
   - AltGr+U
@@ -253,8 +177,8 @@ layers:
   - AltGr+N
   - AltGr+M
   - AltGr+,
-  - AltGr+.
-  - AltGr+/
+  - Sft+AltGr+.
+  - Sft+AltGr+/
   - {t: ▽, type: trans}
   - AltGr+␣
   - Shift
@@ -294,9 +218,9 @@ layers:
   - BOOT
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - Gui
-  - {t: ▽, type: trans}
+  - {type: held alternate}
   - {t: ▽, type: trans}
   MIRROR:
   - {t: ▽, type: trans}
@@ -332,6 +256,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {type: held}

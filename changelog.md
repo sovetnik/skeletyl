@@ -1,5 +1,12 @@
 # changelog
 
+## Mirrored thumb shortcuts
+
+- On DEFAULT, the middle right thumb holds NAV and the outer right thumb holds ALT_CHARS. Their taps still send Backspace and Forward Delete, respectively.
+- Hold the two outermost positions of the right thumb cluster (SYM and ALT_CHARS) for MIRROR. On the left, hold NAV first, then the outer thumb key, for COMMAND.
+- Removed the COMMIT layer. On NAV, C now sends Command+Shift+3 for a full-screen screenshot and V sends Command+Shift+4 for a selected area on macOS.
+- Regenerated the keymap diagram using the Skeletyl physical layout and corrected the layer activation highlights.
+
 ## Right thumb cluster
 
 - On DEFAULT, the middle right thumb key sends Backspace on tap and holds ALT_CHARS, matching Charybdis. On NAV, it sends Right Shift immediately.

@@ -11,13 +11,12 @@
 #define ______ &trans
 
 #define DEF 0
-#define GIT 1
-#define SYM 2
-#define NAV 3
-#define NUM 4
-#define ALT 5
-#define CMD 6
-#define MIR 7
+#define SYM 1
+#define NAV 2
+#define NUM 3
+#define ALT 4
+#define CMD 5
+#define MIR 6
 
 #define MEH(key) LS(LC(LA(key)))
 
@@ -72,17 +71,7 @@
 _ Q          _ W          _ E          _ R         _ T             _ Y          _ U          _ I          _ O          _ P
 &hml LGUI A  &hml LALT S  &hml LCTRL D &hml LSHFT F _ G             _ H          &hmr LSHFT J &hmr LCTRL K &hmr LALT L  &hmr LGUI SEMI
 _ Z          _ X          _ C          _ V         _ B             _ N          _ M          _ COMMA      _ DOT        _ FSLH
-                          _ CAPS       &mt LSHFT SPACE &la NAV     &la SYM      &lt ALT BSPC   &nav_tap NAV DEL
-            >;
-        };
-
-        git_layer {
-            display-name = "COMMIT";
-            bindings = <
-_ TAB        _ Q          _ W          _ E         _ R             _ Y          _ U          _ S          _ V          _ TAB
-_ LSFT       _ A          _ S          _ D         _ F             _ TAB        _ J          _ K          _ L          _ LSFT
-_ LCTRL      _ Z          _ X          _ C         _ V             ___          ___          ___          ___          _ RCTRL
-                          _ LALT       _ SPACE     ______          &tog GIT     _ SPACE      _ PSCRN
+                          _ CAPS       &mt LSHFT SPACE &la NAV     &la SYM      &nav_tap NAV BSPC &lt ALT DEL
             >;
         };
 
@@ -101,7 +90,7 @@ _ BSL        ___          _ LS(LBKT)   _ LBKT      _ UNDER         _ EQUAL      
             bindings = <
 _ HOME       _ END        &swapper_mac &tabber     _ ESC           _ ESC        _ HOME       _ END        _ BSPC       _ DEL
 _ LEFT       _ DOWN       _ UP         _ RIGHT     _ RET           _ LEFT       _ DOWN       _ UP         _ RIGHT      _ RET
-_ PSPC       _ NSPC       &tog GIT     _ PSCRN     _ TAB           _ TAB        _ PG_UP      _ PG_DN      _ APOS       ___
+_ PSPC       _ NSPC       _ LG(LS(N3)) _ LG(LS(N4)) _ TAB          _ TAB        _ PG_UP      _ PG_DN      _ APOS       ___
                           &mo CMD      ______      ______          ______       _ RSHFT      ______
             >;
         };

@@ -1,5 +1,11 @@
 # configuration for https://github.com/caksoylar/keymap-drawer
 parse_config:
+  mark_alternate_layer_activators: true
+  # Drawer tracks &mo as a layer activator. Alias our layer-access macro
+  # for visualization so it also sees the hold action in &nav_tap.
+  zmk_preamble: |
+    #define KEYMAP_DRAWER
+    #define la mo
   raw_binding_map:
     "&m_ldsh": "<-"
     "&m_rdsh": "->"
