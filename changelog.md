@@ -1,5 +1,11 @@
 # changelog
 
+## Right thumb cluster
+
+- On DEFAULT, the middle right thumb key sends Backspace on tap and holds ALT_CHARS, matching Charybdis. On NAV, it sends Right Shift immediately.
+- On DEFAULT, the outermost right thumb key sends Forward Delete on tap and holds NAV through the same layer-access behavior as the left thumb key.
+- Both hold-taps use the balanced flavor with a 200 ms tapping term and a 175 ms quick-tap window.
+
 ## legacy exterminatus
 
 Source: commit `25083f5` (`Update zmk to latest (#1)`).

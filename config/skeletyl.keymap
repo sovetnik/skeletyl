@@ -31,7 +31,24 @@
 #define NSPC LC(RIGHT)
 #define PSPC LC(LEFT)
 
+&lt {
+    flavor = "balanced";
+    tapping-term-ms = <200>;
+    quick-tap-ms = <175>;
+};
+
 / {
+    behaviors {
+        nav_tap: nav_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <175>;
+            bindings = <&la>, <&kp>;
+        };
+    };
+
     conditional_layers {
         compatible = "zmk,conditional-layers";
         tri_layer {
@@ -55,7 +72,7 @@
 _ Q          _ W          _ E          _ R         _ T             _ Y          _ U          _ I          _ O          _ P
 &hml LGUI A  &hml LALT S  &hml LCTRL D &hml LSHFT F _ G             _ H          &hmr LSHFT J &hmr LCTRL K &hmr LALT L  &hmr LGUI SEMI
 _ Z          _ X          _ C          _ V         _ B             _ N          _ M          _ COMMA      _ DOT        _ FSLH
-                          _ CAPS       &mt LSHFT SPACE &la NAV     &la SYM      &mt RSHFT BSPC  &mo ALT
+                          _ CAPS       &mt LSHFT SPACE &la NAV     &la SYM      &lt ALT BSPC   &nav_tap NAV DEL
             >;
         };
 
@@ -85,7 +102,7 @@ _ BSL        ___          _ LS(LBKT)   _ LBKT      _ UNDER         _ EQUAL      
 _ HOME       _ END        &swapper_mac &tabber     _ ESC           _ ESC        _ HOME       _ END        _ BSPC       _ DEL
 _ LEFT       _ DOWN       _ UP         _ RIGHT     _ RET           _ LEFT       _ DOWN       _ UP         _ RIGHT      _ RET
 _ PSPC       _ NSPC       &tog GIT     _ PSCRN     _ TAB           _ TAB        _ PG_UP      _ PG_DN      _ APOS       ___
-                          &mo CMD      ______      ______          ______       ______       ______
+                          &mo CMD      ______      ______          ______       _ RSHFT      ______
             >;
         };
 
